@@ -39,12 +39,20 @@ p{color:#b9c5d4}
 .tag{display:inline-block;border:1px solid #3a536b;color:#b6d8f2;padding:4px 10px;border-radius:20px;font-size:12px;margin:3px}
 .muted{font-size:14px;color:#a6b3c3}
 .software-title{display:flex;align-items:center;gap:16px;margin:38px 0 20px}
+.software-title.first{margin-top:14px}
 .software-title h2{margin:0}
-.software-title img{width:68px;height:68px;object-fit:contain}
+.software-title img{width:68px;height:68px;object-fit:contain;flex-shrink:0}
 .feature.corner img{object-fit:contain;min-height:0;height:auto}
 .corner-image{padding:18px}
-.beta-note{border-left:3px solid #83caff;background:#101927;padding:16px 22px;margin-top:24px;border-radius:6px}
-.beta-note p{margin:6px 0}
+.beta-note{border-left:3px solid #83caff;background:#101927;padding:24px 26px;margin-top:28px;border-radius:8px}
+.beta-note p{margin:8px 0}
+.beta-note h3{font-size:22px;margin:0 0 10px}
+.beta-note h4{font-size:17px;color:#edf2f8;margin:22px 0 8px}
+.install-steps{padding-left:24px;margin:12px 0;color:#d2dce9;font-size:15px}
+.install-steps li{padding:4px 0 4px 5px}
+.install-steps li::marker{color:#83caff;font-weight:700}
+.install-steps strong{color:#edf2f8}
+.install-reassurance{background:#172536;border:1px solid #2c4258;border-radius:7px;padding:12px 16px;margin:16px 0;color:#c4def3;font-size:14px}
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .photo{background:#111a27;border:1px solid #263344;border-radius:10px;overflow:hidden;text-align:left;padding:0;color:white;cursor:zoom-in;font:inherit}
 .photo img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
@@ -77,6 +85,8 @@ nav{padding:10px 16px}
 .hero p{font-size:17px}
 .flo-layout{grid-template-columns:1fr;gap:20px}
 .flo-logo{max-width:180px}
+.software-title img{width:56px;height:56px}
+.beta-note{padding:20px}
 }
 </style>
 </head>
@@ -107,7 +117,11 @@ nav{padding:10px 16px}
 
 <section class="section wrap" id="software">
 <div class="eyebrow">Free astronomy software</div>
+
+<div class="software-title first">
+<img src="images/AstroVista3DIcon.png" alt="Astro Vista 3D application icon" loading="lazy">
 <h2>Astro Vista 3D</h2>
+</div>
 <div class="split feature">
 <img src="images/Neb.jpg" alt="Heart Nebula astrophotograph" loading="lazy">
 <div class="copy">
@@ -153,12 +167,34 @@ nav{padding:10px 16px}
 </div>
 </div>
 
-<div class="beta-note">
-<strong>A note about these public beta releases</strong>
-<p class="muted">Both applications have been developed and tested on an Apple M4 Mac. Compatibility with earlier Apple Silicon Macs and older macOS versions has not yet been independently verified.</p>
-<p class="muted">These applications are not currently notarised by Apple, so macOS may display a security warning or prevent them from opening. Please read the included instructions and only install software from sources you trust.</p>
-<p class="muted">Feedback is very welcome! If you encounter any issues, please include your Mac model, macOS version and a description of the problem.</p>
-<a href="https://github.com/AstroLaVista1/astrolavista1.github.io/issues">Report an issue or share feedback</a>
+<div class="beta-note" id="installation">
+<div class="eyebrow">Getting started</div>
+<h3>Free software for Apple Silicon Macs</h3>
+<p>Both applications are completely free and have been developed and tested on an Apple M4 Mac. Compatibility with earlier Apple Silicon Macs and older macOS versions has not yet been independently verified, so your feedback is very welcome.</p>
+
+<h4>First-time installation on Mac</h4>
+<p>As these are independently developed applications that have not yet been notarised by Apple, macOS may require an additional approval step when opening them for the first time.</p>
+<p>If macOS says it cannot verify the developer or application, and you trust the download, follow these simple steps:</p>
+
+<ol class="install-steps">
+<li>Download and extract the ZIP file.</li>
+<li>Double-click the application to open it.</li>
+<li>When the verification message appears, click <strong>Done</strong>.</li>
+<li>Open <strong>System Settings → Privacy &amp; Security</strong>.</li>
+<li>Scroll down to the Security section and click <strong>Open Anyway</strong>.</li>
+<li>Authenticate and confirm your choice when prompted.</li>
+</ol>
+
+<div class="install-reassurance">
+<strong>Good to know:</strong> You should only need to complete this approval process once for each downloaded version. It approves the individual application without disabling your Mac's wider security settings.
+</div>
+
+<p class="muted">Only approve software downloaded from sources you trust. If macOS reports that an application contains malware or is damaged, do not proceed. The appearance of these settings may vary depending on your macOS version.</p>
+
+<h4>Feedback is welcome!</h4>
+<p>These applications are part of a growing collection of free astronomy software developed by Astro La Vista. If you encounter any issues or have suggestions for future improvements, I'd love to hear from you.</p>
+<p class="muted">When reporting an issue, please include your Mac model, macOS version and a brief description of the problem.</p>
+<a href="https://github.com/AstroLaVista1/astrolavista1.github.io/issues">Report an issue or share feedback →</a>
 </div>
 
 <div style="margin-top:28px">
