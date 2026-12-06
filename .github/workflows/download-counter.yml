@@ -1,0 +1,66 @@
+name: Update Download Counter
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: download-counter
+  cancel-in-progress: false
+
+jobs:
+  update-counter:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout website
+        uses: actions/checkout@v4
+
+      - name: Retrieve download statistics
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --paginate --slurp \
+            "repos/${GITHUB_REPOSITORY}/releases?per_page=100" \
+            > /tmp/releases.json
+
+          python3 <<'PY'
+          import json
+          from pathlib import Path
+
+          pages = json.loads(Path("/tmp/releases.json").read_text())
+
+          total = sum(
+              asset["download_count"]
+              for page in pages
+              for release in page
+              if not release["draft"]
+              for asset in release["assets"]
+              if asset["name"].lower().endswith(
+                  (".zip", ".exe", ".msi", ".dmg", ".pkg")
+              )
+          )
+
+          Path("downloads.json").write_text(
+              json.dumps({"total": total}, indent=2) + "\n"
+          )
+
+          print(f"Total app downloads: {total:,}")
+          PY
+
+      - name: Save updated counter
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add downloads.json
+
+          if git diff --cached --quiet; then
+            echo "Download count unchanged."
+          else
+            git commit -m "Update app download counter"
+            git push
+          fi
