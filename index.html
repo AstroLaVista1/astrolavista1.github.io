@@ -130,11 +130,7 @@ nav{padding:10px 16px}
 <section class="section wrap" id="software">
 <div class="eyebrow">Free astronomy software</div>
 
-<div class="download-counter" aria-label="Total app downloads">
-<div class="download-number" id="download-total" aria-live="polite">—</div>
-<div class="download-label">Total App Downloads</div>
-<p class="muted" id="download-status">Created with care. Shared for free.</p>
-</div>
+<p class="muted">Created with care. Shared for free.</p>
 
 <div class="software-title first">
 <img src="images/AstroVista3DIcon.png" alt="Astro Vista 3D application icon" loading="lazy">
@@ -178,9 +174,9 @@ nav{padding:10px 16px}
 <span class="tag">Free</span>
 <span class="tag">Public Beta</span>
 </div>
-<a class="button" href="https://github.com/AstroLaVista1/astrolavista1.github.io/releases/download/astro-corner-checker-v1.1.0-windows-beta/Astro-Corner-Checker-v1.1.0-Windows-x64.zip">Download for Windows ↓</a>
+<a class="button" href="https://apps.microsoft.com/detail/9NFPNDLR56RG">Get it from Microsoft Store</a>
 <a class="button" href="https://github.com/AstroLaVista1/astrolavista1.github.io/releases/download/astro-corner-checker-v1.1.0-beta/Astro-Corner-Checker-v1.1.0-Apple-Silicon.zip">Download for Mac ↓</a>
-<p class="muted">Version 1.1.0 · Windows x64 (16.7 MB) · Apple Silicon (16.5 MB)</p>
+<p class="muted">Version 1.1.0 · Windows x64 (17.1 MB) · Apple Silicon (16.5 MB)</p>
 <a href="https://github.com/AstroLaVista1/astrolavista1.github.io/releases/tag/astro-corner-checker-v1.1.0-windows-beta">Windows release notes</a> · <a href="https://github.com/AstroLaVista1/astrolavista1.github.io/releases/tag/astro-corner-checker-v1.1.0-beta">Mac release notes</a>
 <p class="muted">No additional software required. Designed for visual inspection of your images.</p>
 </div>
@@ -216,13 +212,15 @@ nav{padding:10px 16px}
 <p>All applications are completely free. Astro Corner Checker is now available for Windows x64 and Apple Silicon Macs, whilst Astro Vista 3D and Astro CA Corrector are currently available for Apple Silicon Macs only. Compatibility across different computers and operating system versions is still being evaluated, so your feedback is very welcome.</p>
 <h4>Getting started on Windows</h4>
 <ol class="install-steps">
-<li>Download the Windows ZIP file.</li>
-<li>Right-click the ZIP file and select <strong>Extract All</strong>.</li>
-<li>Open the extracted folder.</li>
-<li>Double-click Astro Corner Checker.exe to launch the application.</li>
+<li>Click the <strong>Get it from Microsoft Store</strong> button above.</li>
+<li>Install Astro Corner Checker through the Microsoft Store.</li>
+<li>Launch the application from your Windows Start menu.</li>
+<li>Optionally, pin the application to your taskbar for easy access.</li>
 </ol>
-<p>No installation or additional software is required. As the application is not yet digitally signed, Windows SmartScreen may display an unfamiliar application warning.</p>
-<p class="muted">Only run software downloaded from trusted sources. Do not ignore malware detection warnings or disable your security software.</p><h4>First-time installation on Mac</h4>
+<div class="install-reassurance">
+<strong>Good to know:</strong> Astro Corner Checker is now officially available through the Microsoft Store, providing a secure and straightforward installation experience. No additional software is required.
+</div>
+<h4>First-time installation on Mac</h4>
 <p>As these are independently developed applications that have not yet been notarised by Apple, macOS may require an additional approval step when opening them for the first time.</p>
 <p>If macOS says it cannot verify the developer or application, and you trust the download, follow these simple steps:</p>
 
@@ -341,17 +339,7 @@ viewer.showModal();
 document.getElementById('close').addEventListener('click',()=>viewer.close());
 viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close()});
 
-async function loadDownloadTotal(){
-  try{
-    const response=await fetch('https://raw.githubusercontent.com/AstroLaVista1/astrolavista1.github.io/main/downloads.json');
-    if(!response.ok)throw new Error('Download data unavailable');
-    const data=await response.json();
-    if(!Number.isSafeInteger(data.total)||data.total<0)throw new Error('Invalid total');
-    document.getElementById('download-total').textContent=data.total.toLocaleString('en-GB');
-  }catch(error){
-    document.getElementById('download-status').textContent='Download count temporarily unavailable.';
-  }
-}
+
 async function loadSupporters(){
   try{
     const response=await fetch('supporters.json');
@@ -369,7 +357,7 @@ async function loadSupporters(){
     document.getElementById('supporter-message').hidden=!!list.children.length;
   }catch(error){console.warn('Supporter list unavailable');}
 }
-loadDownloadTotal();
+
 loadSupporters();
 </script>
 </body>
