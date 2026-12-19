@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Astro CA Corrector 1.0.0 | Library downloads · Astro La Vista</title>
+<style>
+:root{color-scheme:dark}body{margin:0;background:#101722;color:#e8eef8;font:1.04rem/1.6 system-ui,sans-serif}
+main{max-width:46rem;padding:clamp(1rem,5vw,3rem);margin:auto}
+h1,h2{line-height:1.15;text-wrap:balance}h1{font-size:clamp(2rem,6vw,3rem);margin:.5rem 0}
+header{padding:1rem 0}header strong{letter-spacing:.12em;text-transform:uppercase;color:#82dfc5;font-size:.87rem}
+section{border-top:1px solid #43526a;padding:1rem 0 2rem}
+a{color:#96d9ff;text-underline-offset:.2em}button,.download{display:inline-block;border:0;border-radius:.4rem;padding:.65rem 1rem;font:inherit;font-weight:650;background:#91e1cd;color:#0c2028;text-decoration:none;cursor:pointer}
+button:disabled{color:#b9c5d5;background:#344255;cursor:default}
+input{width:1.2rem;height:1.2rem;accent-color:#91e1cd;vertical-align:middle}label{display:block;margin:1rem 0}
+small,footer{display:block;color:#c7d1df;margin:1rem 0}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #fad18e;outline-offset:4px}
+</style></head>
+<body><main>
+<header><strong>Astro La Vista · Windows x64</strong><h1>Astro CA Corrector 1.0.0</h1>
+<p>Library sources and replacement tools for Windows package 1.0.0.0. Both downloads are free. No account is required.</p></header>
+<section><h2>Third-party sources and notices</h2>
+<p>Qt, PySide6 and Shiboken6 6.12.1 source archives, build notes, editable Public Suffix List data and licence texts. Open THIRD-PARTY-NOTICES.md first.</p>
+<a class="download" href="https://github.com/AstroLaVista1/Astro-La-Vista-Compliance/releases/download/astro-ca-corrector-v1.0.0/Astro-CA-Corrector-1.0.0-Sources.zip">Download sources · 126.5 MiB</a>
+<small>No customer licence acceptance is required for these materials.</small></section>
+<section><h2>Offline library replacement kit</h2>
+<p>Use compatible modified libraries outside the Store installation. This kit includes the compiled application and Microsoft runtime components. Extract it into a new folder and read README.txt before running recombine.cmd.</p>
+<p><a href="CUSTOMER-LICENCE.txt" target="_blank" rel="noopener">Read the customer licence (new tab)</a>. Your open-source rights, including LGPL library modification and debugging, remain unchanged.</p>
+<label><input type="checkbox" id="agree" autocomplete="off"> I agree to the customer licence for the proprietary application materials.</label>
+<button type="button" id="kit" disabled>Download offline kit · 83.9 MiB</button>
+<small>This checkbox enables the button on this page only. GitHub also offers direct downloads. The offline tool asks for agreement before assembly. Neither prompt records your choice.</small>
+<noscript>With JavaScript disabled, read the licence before using the kit from the <a href="https://github.com/AstroLaVista1/Astro-La-Vista-Compliance/releases/tag/astro-ca-corrector-v1.0.0">GitHub release</a>.</noscript></section>
+<section><h2>Verify your download</h2><p>Compare the ZIP’s SHA-256 value with <a href="SHA256SUMS.txt">these checksums</a> before extraction. In PowerShell, run <code>Get-FileHash</code> followed by the quoted path to your file.</p></section>
+<footer><a href="privacy.html">Privacy</a> · <a href="https://astrolavista.net/">Astro La Vista</a> · <a href="https://github.com/AstroLaVista1/Astro-La-Vista-Compliance/releases/tag/astro-ca-corrector-v1.0.0">GitHub release</a></footer>
+</main>
+<script>
+const agree = document.getElementById('agree');
+const kit = document.getElementById('kit');
+function update() { kit.disabled = !agree.checked; }
+window.addEventListener('pageshow', () => { agree.checked = false; update(); });
+agree.addEventListener('change', update);
+kit.addEventListener('click', () => { if (agree.checked) window.location.assign('https://github.com/AstroLaVista1/Astro-La-Vista-Compliance/releases/download/astro-ca-corrector-v1.0.0/Astro-CA-Corrector-1.0.0-x64-Offline-Kit.zip'); });
+update();
+</script></body></html>

@@ -1,0 +1,46 @@
+Astro CA Corrector 1.0.0 for Windows x64 | Astro La Vista
+Customer licence | 19 December 2026
+
+Please read these terms before accepting the application or the offline
+application kit. If you do not agree, decline the proprietary materials.
+Access to open-source materials and rights under their licences do not
+depend on acceptance of these terms.
+
+By accepting these terms, or by assembling, installing or using the
+proprietary application materials after being presented with these terms,
+you agree to this customer licence. This does not limit any rights granted
+under applicable third-party or open-source licences.
+
+1. You may install and use this free application on your Windows devices,
+make backup copies and process your own or authorised images. Your images
+and results remain yours. Astro La Vista retains its rights in the
+proprietary application and correction engine. No sale or redistribution
+of those proprietary parts is authorised except as expressly permitted
+below or required by applicable law.
+
+2. Third-party components retain their respective licences. See
+THIRD-PARTY-NOTICES.md and Notices. Where these terms would limit rights
+granted by a component's licence, that licence governs the component.
+Nothing here restricts rights under applicable law or open-source terms.
+
+3. You may copy and use the supplied application materials to modify or
+replace LGPL libraries, recombine or relink the application with compatible
+modified versions and install and run the resulting copies. You may reverse
+engineer the combined work for debugging such modifications. These rights
+include using the offline kit independently of the Store installation.
+
+4. Microsoft runtime components are licensed for use as part of this
+application. Keep their notices. Except where applicable law or the
+relevant licence permits, do not distribute them separately, transfer,
+rent, lease, lend, modify, reverse engineer, decompile or disassemble them,
+circumvent their technical limitations or remove proprietary notices.
+Respect applicable export laws. Intel IPP is supplied subject to the
+included Intel Simplified Software License. Its restrictions apply to
+Intel software, including its operation, and do not extend to separate
+LGPL library code. Leave those proprietary runtime components intact
+when replacing Qt libraries.
+
+5. Keep original images and check results before relying on them. The
+application is provided as available without additional warranties to
+the extent allowed by law. Nothing here limits statutory consumer rights
+or excludes liability that cannot lawfully be excluded.
