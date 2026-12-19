@@ -1,0 +1,2 @@
+aa640f13d368d509c1b9a0ccba4f74ef2d67516e489e79b5350d7c3ca7b68254  Astro-CA-Corrector-1.0.0-Sources.zip
+8e36167930153f6529deed7aa06eed50ff062729a93c48ef2383fe358df77653  Astro-CA-Corrector-1.0.0-x64-Offline-Kit.zip
