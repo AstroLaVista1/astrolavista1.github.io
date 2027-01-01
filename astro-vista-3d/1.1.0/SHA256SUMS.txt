@@ -1,0 +1,3 @@
+5da6b12ebb743d9d8dc67d0aca5e9c4c6a5ef725caa6bb4107e3dc64eac49cb5  Astro-Vista-3D-1.1.0-FFmpeg-Source.zip
+5726e72036410e77230103be27ec262501c3f67efdeee7cc160e4a6ddf2617e7  Astro-Vista-3D-1.1.0-Sources.zip
+73fe1b04668f0a5e54f310845e1a6422a75e4e9249d326e873bf215bfb756dc4  CUSTOMER-LICENCE.txt
